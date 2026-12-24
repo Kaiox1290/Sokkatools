@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "published": "2026-12-24T05:51:04Z",
+  "published": "2026-12-24T05:51:18Z",
   "notes": [
     "أول إصدار من sokka",
     "بتثبّت من الملف المضغوط، وبعد كده بيحدّث نفسه من هنا"
@@ -12,12 +12,6 @@
       "sha256": "e0d986f644c6bf74a76eceb5d5c5c2c05c04a8c9bfd8fbdee4515c1d046818ff",
       "size": 3212836,
       "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/sokka.exe"
-    },
-    {
-      "path": "version.json",
-      "sha256": "17bce008e9cb30559dcfa1fa68c6b5f95ee46a627890bdbb2547c22b585d1ee7",
-      "size": 64,
-      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/version.json"
     },
     {
       "path": "_internal/VCRUNTIME140.dll",
