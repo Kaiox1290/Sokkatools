@@ -1,0 +1,1331 @@
+{
+  "version": "1.0.0",
+  "published": "2026-12-24T05:51:04Z",
+  "notes": [
+    "أول إصدار من sokka",
+    "بتثبّت من الملف المضغوط، وبعد كده بيحدّث نفسه من هنا"
+  ],
+  "min_version": "0",
+  "files": [
+    {
+      "path": "sokka.exe",
+      "sha256": "e0d986f644c6bf74a76eceb5d5c5c2c05c04a8c9bfd8fbdee4515c1d046818ff",
+      "size": 3212836,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/sokka.exe"
+    },
+    {
+      "path": "version.json",
+      "sha256": "17bce008e9cb30559dcfa1fa68c6b5f95ee46a627890bdbb2547c22b585d1ee7",
+      "size": 64,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/version.json"
+    },
+    {
+      "path": "_internal/VCRUNTIME140.dll",
+      "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
+      "size": 120400,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__VCRUNTIME140.dll"
+    },
+    {
+      "path": "_internal/VCRUNTIME140_1.dll",
+      "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
+      "size": 49776,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__VCRUNTIME140_1.dll"
+    },
+    {
+      "path": "_internal/_bz2.pyd",
+      "sha256": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc",
+      "size": 86896,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___bz2.pyd"
+    },
+    {
+      "path": "_internal/_decimal.pyd",
+      "sha256": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d",
+      "size": 262000,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___decimal.pyd"
+    },
+    {
+      "path": "_internal/_elementtree.pyd",
+      "sha256": "5009a9a53c03ef8387443b5cf6ce08e5c3a79727466a0b931c5bbca915bf89ca",
+      "size": 135160,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___elementtree.pyd"
+    },
+    {
+      "path": "_internal/_hashlib.pyd",
+      "sha256": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba",
+      "size": 68976,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___hashlib.pyd"
+    },
+    {
+      "path": "_internal/_lzma.pyd",
+      "sha256": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf",
+      "size": 161136,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___lzma.pyd"
+    },
+    {
+      "path": "_internal/_socket.pyd",
+      "sha256": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d",
+      "size": 85496,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___socket.pyd"
+    },
+    {
+      "path": "_internal/_ssl.pyd",
+      "sha256": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040",
+      "size": 179432,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal___ssl.pyd"
+    },
+    {
+      "path": "_internal/api-ms-win-core-console-l1-1-0.dll",
+      "sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-console-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-datetime-l1-1-0.dll",
+      "sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-datetime-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-debug-l1-1-0.dll",
+      "sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3",
+      "size": 21944,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-debug-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-errorhandling-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-fibers-l1-1-0.dll",
+      "sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-fibers-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-fibers-l1-1-1.dll",
+      "sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-fibers-l1-1-1.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-file-l1-1-0.dll",
+      "sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585",
+      "size": 26152,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-file-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-file-l1-2-0.dll",
+      "sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-file-l1-2-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-file-l2-1-0.dll",
+      "sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989",
+      "size": 21960,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-file-l2-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-handle-l1-1-0.dll",
+      "sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9",
+      "size": 21944,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-handle-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-heap-l1-1-0.dll",
+      "sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-heap-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+      "sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-interlocked-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-kernel32-legacy-l1-1-1.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-libraryloader-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-localization-l1-2-0.dll",
+      "sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-localization-l1-2-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-memory-l1-1-0.dll",
+      "sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-memory-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-namedpipe-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9",
+      "size": 21968,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-processenvironment-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+      "sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-processthreads-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+      "sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-processthreads-l1-1-1.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-profile-l1-1-0.dll",
+      "sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-profile-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1",
+      "size": 21960,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-rtlsupport-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-string-l1-1-0.dll",
+      "sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-string-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-synch-l1-1-0.dll",
+      "sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-synch-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-synch-l1-2-0.dll",
+      "sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-synch-l1-2-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e",
+      "size": 22072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-sysinfo-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-sysinfo-l1-2-0.dll",
+      "sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-sysinfo-l1-2-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-timezone-l1-1-0.dll",
+      "sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-timezone-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-core-util-l1-1-0.dll",
+      "sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d",
+      "size": 21944,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-core-util-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-conio-l1-1-0.dll",
+      "sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-conio-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-convert-l1-1-0.dll",
+      "sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4",
+      "size": 26056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-convert-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-environment-l1-1-0.dll",
+      "sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-environment-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db",
+      "size": 22056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-filesystem-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-heap-l1-1-0.dll",
+      "sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-heap-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-locale-l1-1-0.dll",
+      "sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e",
+      "size": 22080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-locale-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-math-l1-1-0.dll",
+      "sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f",
+      "size": 30248,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-math-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-process-l1-1-0.dll",
+      "sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-process-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+      "sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b",
+      "size": 26152,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-runtime-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+      "sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6",
+      "size": 26168,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-stdio-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-string-l1-1-0.dll",
+      "sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40",
+      "size": 26176,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-string-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-time-l1-1-0.dll",
+      "sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156",
+      "size": 22096,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-time-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/api-ms-win-crt-utility-l1-1-0.dll",
+      "sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac",
+      "size": 21952,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__api-ms-win-crt-utility-l1-1-0.dll"
+    },
+    {
+      "path": "_internal/base_library.zip",
+      "sha256": "e5c7f3485c437febf7c59ad34b4ff85b0dc8426cb6cd637580e02dd31e092e15",
+      "size": 1333717,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__base_library.zip"
+    },
+    {
+      "path": "_internal/libcrypto-3.dll",
+      "sha256": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7",
+      "size": 5231472,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__libcrypto-3.dll"
+    },
+    {
+      "path": "_internal/libssl-3.dll",
+      "sha256": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe",
+      "size": 794992,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__libssl-3.dll"
+    },
+    {
+      "path": "_internal/pyexpat.pyd",
+      "sha256": "d615e193d1affcdbfe504e90d3621cbdcff94bf72b79d899126534507fd6d27a",
+      "size": 205304,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__pyexpat.pyd"
+    },
+    {
+      "path": "_internal/python3.dll",
+      "sha256": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c",
+      "size": 70376,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__python3.dll"
+    },
+    {
+      "path": "_internal/python312.dll",
+      "sha256": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+      "size": 6945272,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__python312.dll"
+    },
+    {
+      "path": "_internal/select.pyd",
+      "sha256": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a",
+      "size": 33136,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__select.pyd"
+    },
+    {
+      "path": "_internal/ucrtbase.dll",
+      "sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb",
+      "size": 1361448,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__ucrtbase.dll"
+    },
+    {
+      "path": "_internal/unicodedata.pyd",
+      "sha256": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488",
+      "size": 1140592,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__unicodedata.pyd"
+    },
+    {
+      "path": "_internal/PIL/_imaging.cp312-win_amd64.pyd",
+      "sha256": "f44fee1dd1c49e647fbfc60554997d6e5e6c7f578058a7799ee6870b84df8da2",
+      "size": 2349056,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PIL___imaging.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PIL/_imagingcms.cp312-win_amd64.pyd",
+      "sha256": "67d19452ed36656035cc57a7303eb3c7a4a2ccab30cd2a5d50da8f8605879ba4",
+      "size": 263168,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PIL___imagingcms.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PIL/_imagingmath.cp312-win_amd64.pyd",
+      "sha256": "4b79e2275780970d81311e57a076b890433a62538e6e6bd058cc6f8e6e9cd484",
+      "size": 25600,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PIL___imagingmath.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PIL/_imagingtk.cp312-win_amd64.pyd",
+      "sha256": "97974e1bba8dfdc63c99184aa101ed86d20619129822a993c6e1659f61ba558d",
+      "size": 15360,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PIL___imagingtk.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PIL/_webp.cp312-win_amd64.pyd",
+      "sha256": "33ff1d30a49ae1d922c3e098e721740fe17df7589f9520aa5a141092eae2e20a",
+      "size": 410112,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PIL___webp.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/QtCore.pyd",
+      "sha256": "d6e45fd8c3b3f93f52c4d1b6f9e3ee220454a73f80f65f3d70504bd55415ea37",
+      "size": 2483712,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__QtCore.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/QtGui.pyd",
+      "sha256": "a9408e3b15ff3030f0e9acb3429000d253d3bb7206f750091a7130325f6d0d72",
+      "size": 2494976,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__QtGui.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/QtMultimedia.pyd",
+      "sha256": "b80bcd068bfbbc27e27d0192477ab39bd697c701857db55dfda1c2b97cbfaeb5",
+      "size": 925184,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__QtMultimedia.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/QtNetwork.pyd",
+      "sha256": "0489d021b058700f0ebae0fb582339f5e1534d364baccbe44115ef26fa068fc4",
+      "size": 706048,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__QtNetwork.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/QtWidgets.pyd",
+      "sha256": "a1e97a2ab434c6ae5e56491c60172e59cdcce42960734e8bdf5d851b79361071",
+      "size": 5144576,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__QtWidgets.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/sip.cp312-win_amd64.pyd",
+      "sha256": "a402e6f7a1903cf9ad66f2cbe6101a8ff1f325b4ba9e25664795f4facb5997a7",
+      "size": 120832,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__sip.cp312-win_amd64.pyd"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/audio/qtaudio_wasapi.dll",
+      "sha256": "42cb37503b95a2df47b76ff72f9d94e907a6db33179252f2d7e4b17a499fd691",
+      "size": 98288,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__audio__qtaudio_wasapi.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/audio/qtaudio_windows.dll",
+      "sha256": "a46df163ff82bbeba48a964406080a5a37f39d7d221e8ebe275201a1c5b0dbde",
+      "size": 63984,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__audio__qtaudio_windows.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/bearer/qgenericbearer.dll",
+      "sha256": "0534cef5f54eb6d10b2e90bd6089dc413c555771e12220be9a5cc48adddc803d",
+      "size": 53232,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__bearer__qgenericbearer.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/playlistformats/qtmultimedia_m3u.dll",
+      "sha256": "cef01eebd145171f52b1b106312965f1dfa26371315832d4e51588ec26d20889",
+      "size": 33776,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__playlistformats__qtmultimedia_m3u.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/mediaservice/dsengine.dll",
+      "sha256": "3539aa922fcc946c8af2bdbabf10b0260b9cc14ad62ea331d29766b170d1d3d4",
+      "size": 301040,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__mediaservice__dsengine.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/mediaservice/qtmedia_audioengine.dll",
+      "sha256": "1e8dc7e376664b17a5356e53cfb5bb7cff148e05a5b96923ef59e2c29ada28fd",
+      "size": 68080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__mediaservice__qtmedia_audioengine.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/mediaservice/wmfengine.dll",
+      "sha256": "7e76a6b05ea7919a17c90591aa406e4f4835bb6478b5e43fc683c18f251ea96f",
+      "size": 208368,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__mediaservice__wmfengine.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/platforms/qminimal.dll",
+      "sha256": "05d1e7364dd2a672df3ca44dd6fd85bed3d3dc239dcfe29bfb464f10b4daa628",
+      "size": 844784,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__platforms__qminimal.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/platforms/qoffscreen.dll",
+      "sha256": "54097626faae718a4bc8e436c85b4ded8f8fb7051b2b9563a29aee4ed5c32b7b",
+      "size": 754672,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__platforms__qoffscreen.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/platforms/qwebgl.dll",
+      "sha256": "9c3b2fa2383eeed92bb5810bdcf893ae30fa654a30b453ab2e49a95e1ccf1631",
+      "size": 482288,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__platforms__qwebgl.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/platforms/qwindows.dll",
+      "sha256": "3333ba244c97264e3bd19db5953efa80a6e47aaced9d337ac3287ec718162b85",
+      "size": 1477104,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__platforms__qwindows.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/generic/qtuiotouchplugin.dll",
+      "sha256": "a9bffb0f3cd69cd775c328c916e46440fe80d99119faebc350c7ec51e3e57c41",
+      "size": 68080,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__generic__qtuiotouchplugin.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/iconengines/qsvgicon.dll",
+      "sha256": "42dde60befcf1d9f96b8366a9988626b97d7d0d829ebea32f756d6ecd9ea99a8",
+      "size": 41968,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__iconengines__qsvgicon.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qgif.dll",
+      "sha256": "36174dd4c5f37c5f065c7a26e0ac65c4c3a41fdc0416882af856a23a5d03bb9d",
+      "size": 39408,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qgif.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qicns.dll",
+      "sha256": "f4a229a082d16f80016f366156a2b951550f1e9df6d4177323bbedd92a429909",
+      "size": 45040,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qicns.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qico.dll",
+      "sha256": "1982a635db9652304131c9c6ff9a693e70241600d2ef22b354962aa37997de0b",
+      "size": 38384,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qico.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qjpeg.dll",
+      "sha256": "fb4e980cb5fafa8a4cd4239329aed93f7c32ed939c94b61fb2df657f3c6ad158",
+      "size": 421360,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qjpeg.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qsvg.dll",
+      "sha256": "b3498f0a10ac4cb42cf7213db4944a34594ff36c78c50a0f249c9085d1b1ff39",
+      "size": 32240,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qsvg.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qtga.dll",
+      "sha256": "5b641dec81aec1cf7ac0cce9fc067bb642fbd32da138a36e3bdac3bb5b36c37a",
+      "size": 31728,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qtga.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qtiff.dll",
+      "sha256": "825174429ced6b3dab18115dbc6c9da07bf5248c86ec1bd5c0dcaeca93b4c22d",
+      "size": 390128,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qtiff.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qwbmp.dll",
+      "sha256": "0f05969fb926a62a338782b32446ea3e28e4bfbffc0dbd25ed303fab3404abac",
+      "size": 30192,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qwbmp.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/imageformats/qwebp.dll",
+      "sha256": "6e37acd0d357871f92b7fde7206c904c734caa02f94544df646957df8c4987af",
+      "size": 510448,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__imageformats__qwebp.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/styles/qwindowsvistastyle.dll",
+      "sha256": "d9b21182952682fe7ba63af1df24e23ace592c35b3f31eceef9f0eabeb5881b9",
+      "size": 144368,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__styles__qwindowsvistastyle.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/plugins/platformthemes/qxdgdesktopportal.dll",
+      "sha256": "e23fbc1bec6ceedfa9fd305606a460d9cac5d43a66d19c0de36e27632fddd952",
+      "size": 68592,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__plugins__platformthemes__qxdgdesktopportal.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_ar.qm",
+      "sha256": "a8a1b0d6f958e7366d1c856be61000106d3e7fc993fb931675369892b9002d0b",
+      "size": 130,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_ar.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_bg.qm",
+      "sha256": "9e1ce4d91852352043d9191f1a992838f919cba7e2f2d9bb1161e494e8bf5f5e",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_bg.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_ca.qm",
+      "sha256": "171c7424b24d8502ab53cb3784ff34d8fcfae26557cf8af4dfddec6485acc2fe",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_ca.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_cs.qm",
+      "sha256": "3c0cbfd19490d67d1b3b9e944c3a4d9a9e7f87d7ae35e88d5d5a0077349b5b21",
+      "size": 157,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_cs.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_da.qm",
+      "sha256": "b5036161ce808c728e5fda985f792db565831fd01cf00b282547790c037353a2",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_da.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_de.qm",
+      "sha256": "5805b8ff3747849794e2d70661d737c69c15f1ae763c38e17084b1e5a81e9153",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_de.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_en.qm",
+      "sha256": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+      "size": 16,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_en.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_es.qm",
+      "sha256": "e25e43f046f61022ffe871a2f73c6a12edfc5c3efd958c0e019a721860a053b0",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_es.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_fa.qm",
+      "sha256": "b292afb0763b8c7c30a5af7372bfc12d8a0d00bf3dd4a000715d9f576d9c1a39",
+      "size": 293121,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_fa.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_fi.qm",
+      "sha256": "048ca42dce4faf5fc21d843576e3c6fd963146ecc78554e7e5f34d07f64fb213",
+      "size": 117,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_fi.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_fr.qm",
+      "sha256": "8624033d849e670b12c9532337fcbf260f20848e044fee7787cfe2ac92be28db",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_fr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_gd.qm",
+      "sha256": "49df855a004a17950338af3146466f6df4d5852410bd0b58ea80e0d0203a9d24",
+      "size": 70,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_gd.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_gl.qm",
+      "sha256": "204a01ac7deb6b5bae193afecbd1e50d18c73bf7d94badeb2bbfdf6123c4ed93",
+      "size": 323590,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_gl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_he.qm",
+      "sha256": "c113d14e218d5402b616dabea27969c6f83852676468c5ef051dddefb3ee0235",
+      "size": 83,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_he.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_ar.qm",
+      "sha256": "222088c9752d1cc3bab985ef2dc77e5ae78578dce18a61ec15b39f02e588163d",
+      "size": 8743,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_ar.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_bg.qm",
+      "sha256": "cbcdd1e0bbae332d80ddb0a286056f17c824fa28d353d7fdf12fc97d9f6fe054",
+      "size": 10599,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_bg.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_ca.qm",
+      "sha256": "ecd4283a660f2cf72849b323810d7eadd063120b6f561e05aa1243a5b280946a",
+      "size": 7444,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_ca.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_cs.qm",
+      "sha256": "4ac56fc63e400943bab13f1d4c418502138908e1d488c24aee6131d3d17552aa",
+      "size": 15297,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_cs.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_da.qm",
+      "sha256": "6bb092552a398687119f6d52145f04bf8373977446d8f00c0dcbd56b96829f0f",
+      "size": 4795,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_da.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_de.qm",
+      "sha256": "9962523fbae9f1e4c3b5c3c16860d059291cb30dc5ebe5a5eda4c836a03fed1e",
+      "size": 7570,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_de.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_en.qm",
+      "sha256": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+      "size": 16,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_en.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_es.qm",
+      "sha256": "fd16b279f8cf69077f75e94d90c9c07a2afff3948a579e3789f5ffb5e5f4202d",
+      "size": 10704,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_es.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_fr.qm",
+      "sha256": "687e351c062f688aaff6cf05218d6017b80b1a1b4238d1d30250a55ee41c5fed",
+      "size": 10922,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_fr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_gl.qm",
+      "sha256": "7399a248609974773f60866c87b78ea7dfbc4f750313d692f7886cd763883c9f",
+      "size": 10891,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_gl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_hu.qm",
+      "sha256": "70f33b569c2942f41c6d634ea6a61cb8d80eb2c7011bad48ef6dbae9677960d5",
+      "size": 10284,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_hu.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_it.qm",
+      "sha256": "316fe8d0815e2b4b396895beb38ef1a40431915b5e054df80f4c0cd556f26e4b",
+      "size": 10612,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_it.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_ja.qm",
+      "sha256": "ae603b2c0d434d40cde433ffcba65f9ee27978a9e19316007be7fe782a5b8b47",
+      "size": 7917,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_ja.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_ko.qm",
+      "sha256": "f11c64694e8e34e1d2c46c1a1d15d6ba9f2db7b61de4fdf54eca5ab977c3e052",
+      "size": 5708,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_ko.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_pl.qm",
+      "sha256": "cc6cb4d8c54086224672f2e49e623c8cb7c0c1cd65b8d5ecd42fc9ba3a6065bd",
+      "size": 9673,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_pl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_ru.qm",
+      "sha256": "557b644e6da5f1ec720ef93965617087e4d1f40b2494cc5aa524cf3796108de7",
+      "size": 7288,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_ru.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_sk.qm",
+      "sha256": "f41e33e1d790bd0d3eb180f1f875bc191fe74773628f25c2cad95e1402e66867",
+      "size": 10388,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_sk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_sl.qm",
+      "sha256": "2ec955e662407ebcd8dcdae5aaa21e4108e0b5b0aee0e9db712c27072943535f",
+      "size": 10363,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_sl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_tr.qm",
+      "sha256": "ebdeca0cfee7a9441deb800babfd97c63bc4e421da885c55b3bd49725ebacd25",
+      "size": 4629,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_tr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_uk.qm",
+      "sha256": "497cfc473684692ee44d7a3795e8fb2270c57069fd9eb98a615dd29ab9be8a7c",
+      "size": 9750,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_uk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_zh_CN.qm",
+      "sha256": "c02aaa20923f18addab520be5cb84efd4c723396bdc24b4c9a72d406f101c7b4",
+      "size": 6441,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_zh_CN.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_help_zh_TW.qm",
+      "sha256": "3697f1660d7f2ac9b37ac33cd1c7ecae08adbd26710e7e0076497ccddc8bc830",
+      "size": 9301,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_help_zh_TW.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_hu.qm",
+      "sha256": "bb246aabd501e14ced8b1ffc1369e3d5d26567aae62b3ead4d94c22fb77c3471",
+      "size": 146,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_hu.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_it.qm",
+      "sha256": "9117aac2d07bc86dfa55a29b8825ed27c7093300fcc90e143e135e00e85f09d7",
+      "size": 153,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_it.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_ja.qm",
+      "sha256": "23457ce8e44e233c6f85d56a4ee6a2cecd87c9c7bdde6d8b8a925902eed1cd9c",
+      "size": 146,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_ja.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_ko.qm",
+      "sha256": "4cc1af37e771f0a43898849cff2cd42a820451b8d2b2e88931031629d781db05",
+      "size": 146,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_ko.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_lt.qm",
+      "sha256": "47eb5f97467df769261421d54a5bea1131c9fb9b6388791d38bb6574335b64bf",
+      "size": 165383,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_lt.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_lv.qm",
+      "sha256": "03467738042a15676e504ba02cb326dcdb773b171fada3cd62b7a0e0564314a0",
+      "size": 89,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_lv.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_pl.qm",
+      "sha256": "bd7dd0c2cab119a973dc10c3bff7499d9728b928b541f86056921b30c8db78e6",
+      "size": 161,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_pl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_pt.qm",
+      "sha256": "2c1e7bbf5168a64b43752dd4c547601c0bde6d610f8671fa3e3af38597e84783",
+      "size": 70334,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_pt.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_ru.qm",
+      "sha256": "6492b267608c6fb76907bd8fcfc8f1ef57e9f4ebbc2e81aca81715a88388f94a",
+      "size": 164,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_ru.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_sk.qm",
+      "sha256": "b6adffd889ff96bf195cb997327e7d7005a815cad67823fa6915a19c2d9bb668",
+      "size": 157,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_sk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_sl.qm",
+      "sha256": "c44e0313a9414cc0e490b65b0c036fa11bca959353b228886547bc2c8492034f",
+      "size": 228428,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_sl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_sv.qm",
+      "sha256": "4b4b6ff7fd237c9da0301b4946132e68653d15eb5faf38e4c5fbfebb12dd97f7",
+      "size": 65851,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_sv.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_tr.qm",
+      "sha256": "f574a2cfd4715885c3dbdf5ae60995252673bd94fdaa9586f7e0586f6c1ac0ee",
+      "size": 110,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_tr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_uk.qm",
+      "sha256": "f1621e680e1642f9463e4b07e7e78b50f9a7bdb7c321d7302039cb3405cbdea4",
+      "size": 164,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_uk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_zh_CN.qm",
+      "sha256": "28cde75d7b32c81fef1d4630c37b79a61dec24b357632ff00d6365a57d8be43b",
+      "size": 117347,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_zh_CN.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qt_zh_TW.qm",
+      "sha256": "751ecda0c33e061d91241268357fbd2f6b7f70a1116e714f28d22efd61ec7a1a",
+      "size": 141,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qt_zh_TW.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_ar.qm",
+      "sha256": "e03fe68d83201543698fd7fe267dd5dfc5bfd195147e74ff2f19ac3491401263",
+      "size": 160017,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_ar.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_bg.qm",
+      "sha256": "e448ac9e3f16c29eb27af3012efe21052daa78fabfb34cd6dff2f69ee3bd3cdb",
+      "size": 165337,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_bg.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_ca.qm",
+      "sha256": "52e94fcc9490889b55812c5433d009b44bdc2dc3170eb55b1af444ef4aae1d7f",
+      "size": 210159,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_ca.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_cs.qm",
+      "sha256": "03028b42df5479270371e4c3bdc7df2f56cbbe6dda956a2864ac6f6415861fe8",
+      "size": 174701,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_cs.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_da.qm",
+      "sha256": "7d1e5ca3310b54d104c19bf2abd402b38e584e87039a70e153c4a9af74b25c22",
+      "size": 181387,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_da.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_de.qm",
+      "sha256": "553c046835db9adef15954fa9a576625366ba8bfd16637038c4bcd28e5ebace1",
+      "size": 220467,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_de.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_en.qm",
+      "sha256": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+      "size": 16,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_en.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_es.qm",
+      "sha256": "4ffda56ba3bb5414ab0482d1dde64a6f226e3488f6b7f3f11a150e01f53fa4c8",
+      "size": 165170,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_es.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_fi.qm",
+      "sha256": "e47fe13713e184d07fa4495dde0c589b0e8f562e91574a3558a9363443a4fa72",
+      "size": 179941,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_fi.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_fr.qm",
+      "sha256": "edb32a933cef376a2636634e14e2977ced6284e4aa9a4ac7e2292f9ca54c384a",
+      "size": 166167,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_fr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_gd.qm",
+      "sha256": "63b439dd44139aa3aed54c2ebe03fa9bc77f22c14ed8fba8eff2608445bb233d",
+      "size": 189580,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_gd.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_he.qm",
+      "sha256": "e1ebca16afe8994356f81ca007fbdb9ddf865842010fe908923d873b687cad3f",
+      "size": 138690,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_he.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_hu.qm",
+      "sha256": "c61b67bb9d1e84f0ab0792b6518fe055414a68e44d0c7bc7c862773800fa8299",
+      "size": 160494,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_hu.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_it.qm",
+      "sha256": "7c7dc8b45bf4e41fec60021ab13d9c7655be007b8123db8d7537a119eb64a366",
+      "size": 161172,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_it.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_ja.qm",
+      "sha256": "cba382acc44d3680d400f2c625de93d0c4bd72a90102769edfd1fe91cb9b617b",
+      "size": 129911,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_ja.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_ko.qm",
+      "sha256": "0179ed1b136e1cb3f583351eaa2c545ba3d83a6ee3f82c32505926a1a5f5f183",
+      "size": 156799,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_ko.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_lv.qm",
+      "sha256": "846e047573ae40c83671c3ba7f73e27efc24b98c82701da0df9973e574178bb2",
+      "size": 153608,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_lv.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_pl.qm",
+      "sha256": "ce99032a3b0bf8abad758895cc22837088ead99fd2d2514e2d180693081cfe57",
+      "size": 162982,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_pl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_ru.qm",
+      "sha256": "3da6605668f9178d11a838c4515478084dcfb4f9cf22f99d7a92b492db9c224b",
+      "size": 203767,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_ru.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_sk.qm",
+      "sha256": "d586ae2c314074cf398417fdecb40709d5478dfeb0a67c2fe60d509ee9b59ed7",
+      "size": 125763,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_sk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_tr.qm",
+      "sha256": "6a0bf6e70e7920c2b193e76e92f78f315936955d3b06ac039d917f2e06c43281",
+      "size": 194487,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_tr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_uk.qm",
+      "sha256": "51b8ff55b37dc5907d637a8ddda12fbe816852b0244c74eb4f0fb84867a786e0",
+      "size": 158274,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_uk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtbase_zh_TW.qm",
+      "sha256": "085d29eaf9bbb788b2f2503d74a1ef963a9411ceb600441254ce49a120e1ab63",
+      "size": 127849,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtbase_zh_TW.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_ar.qm",
+      "sha256": "5fc10414e168c1161b8590a5c173d140d31b17cf450f0ac93e666ebf7a2ff908",
+      "size": 11486,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_ar.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_bg.qm",
+      "sha256": "add8675fbc2351fb6c8397ed36932f98553782dd4ce0498efc5b89b050ac8626",
+      "size": 13683,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_bg.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_ca.qm",
+      "sha256": "99aae58ce729312b4ed38db7d8aa42c770eaa4cc3f669626f9beb9676bc21ef2",
+      "size": 14877,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_ca.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_cs.qm",
+      "sha256": "6f116e7a2fdefe84a890df1718d235e61d5731bf7c2e3e57a838f6ec9eede0fa",
+      "size": 15906,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_cs.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_da.qm",
+      "sha256": "39d902411064cc5c5fd45742f1768022a1ae7953700741b2f608e3807e19110a",
+      "size": 13659,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_da.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_de.qm",
+      "sha256": "7d1541468bd09f4a34e78595daebdcfd7bf71715c34bf95c2dcce41bf5484155",
+      "size": 15006,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_de.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_en.qm",
+      "sha256": "9959b510b15d18937848ad13007e30459d2e993c67e564badbfc18f935695c85",
+      "size": 16,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_en.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_es.qm",
+      "sha256": "0866911bfd4c6e78d3517ea298de653caef0b7248aefacdba5236e7565a9b2a5",
+      "size": 17046,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_es.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_fi.qm",
+      "sha256": "628be72c1dc70652ab302e2f8ccb9f3c328e7fdddf7d8d1c5ce21056a9ba84f2",
+      "size": 13883,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_fi.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_fr.qm",
+      "sha256": "622fb2ab66d224c946bbbe8b4b06ccb45ea4b1368ba0e822a07bad4b7c4bbd36",
+      "size": 16502,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_fr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_hu.qm",
+      "sha256": "589d857b96cb1c8e6dcb018c8cdaf71bf06d31aa1271867f8572183c9394f8d7",
+      "size": 16463,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_hu.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_it.qm",
+      "sha256": "aca8d4dd145e671d827e582496f20281dc559ac91e7e13f88cf508bc2d6301ed",
+      "size": 17194,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_it.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_ja.qm",
+      "sha256": "f9a888586c42c22894ccb4180257c2de70299ff5d540087bc334da74a8dd5969",
+      "size": 14337,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_ja.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_ko.qm",
+      "sha256": "f512a5e985535d0309f737e6156f5959ae9b6405e65ff76abae5a139332f2c7a",
+      "size": 11006,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_ko.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_pl.qm",
+      "sha256": "3c4cb711f6a59e5b19e4adc0d0a6be63c0bb55f15626ad640db1bfd1d1363664",
+      "size": 12237,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_pl.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_ru.qm",
+      "sha256": "32c1118415f25a378d356cf01652393c8f9063145bc8f8a93c4f992166fa9d4d",
+      "size": 14109,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_ru.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_sk.qm",
+      "sha256": "82f544f31ffb0ce80340f445ad2c8e2ba57969413ef9b5d10fe4322bb96a6851",
+      "size": 9896,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_sk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_tr.qm",
+      "sha256": "1c79a82dcd0314ebec350293fffe9e2cd35ccc6bd63c449c178d42ef1da375cf",
+      "size": 13295,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_tr.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_uk.qm",
+      "sha256": "ebf67318490f70c765b50b6cc4eb3cd4c0eab9ff10a19bc44a0489b24cecd834",
+      "size": 15781,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_uk.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/translations/qtmultimedia_zh_TW.qm",
+      "sha256": "981492bd3b7a83b280f7de296be80d55fc3150a45358f93745e4be3ddeec5cb7",
+      "size": 9951,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__translations__qtmultimedia_zh_TW.qm"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/MSVCP140.dll",
+      "sha256": "88f55d86b50b0a7e55e71ad2d8f7552146ba26e927230daf2e26ad3a971973c5",
+      "size": 590112,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__MSVCP140.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/MSVCP140_1.dll",
+      "sha256": "446c48c1224c289bd3080087fe15d6759416d64f4136addf30086abd5415d83f",
+      "size": 31728,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__MSVCP140_1.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Core.dll",
+      "sha256": "8d2ff4ce9096ddccc4f4cd62c2e41fc854cfd1b0d6e8d296645a7f5fd4ae565a",
+      "size": 6023664,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Core.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5DBus.dll",
+      "sha256": "1aa70b106a10c86946e23caa9fc752dc16e29fbe803bba1f1ab30d1c63ee852a",
+      "size": 436720,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5DBus.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Gui.dll",
+      "sha256": "5e7d2d41b8b92a880e83b8cc0ca173f5da61218604186196787ee1600956be1e",
+      "size": 7008240,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Gui.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Multimedia.dll",
+      "sha256": "1a59ae2a9ff768ad6bfb888fe3dd2544e238f0b28da83cf375ebd803ce713dc4",
+      "size": 746480,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Multimedia.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Network.dll",
+      "sha256": "4ef341ae9302e793878020f0740b09b0f31cb380408a697f75c69fdbd20fc7a1",
+      "size": 1340400,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Network.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Qml.dll",
+      "sha256": "30035484c81590976627f8face9507caa8581a7dc7630cccf6a8d6de65cab707",
+      "size": 3591664,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Qml.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5QmlModels.dll",
+      "sha256": "51e4e5a5e91f78774c44f69b599fae4735277ef2918f7061778615cb5c4f6e81",
+      "size": 438768,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5QmlModels.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Quick.dll",
+      "sha256": "c81ad3c1111544064b1830c6f1aef3c1fd13b401546ab3b852d697c0f4d854b3",
+      "size": 4148720,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Quick.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Svg.dll",
+      "sha256": "7348cfc6444438b8845fb3f59381227325d40ca2187d463e82fc7b8e93e38db5",
+      "size": 330736,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Svg.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5WebSockets.dll",
+      "sha256": "6b56f77da6f17880a42d2f9d2ec8b426248f7ab2196a0f55d37ade39e3878bc6",
+      "size": 149488,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5WebSockets.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/Qt5Widgets.dll",
+      "sha256": "3788c669d4b645e5a576de9fc77fca776bf516d43c89143dc2ca28291ba14358",
+      "size": 5498352,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__Qt5Widgets.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/VCRUNTIME140.dll",
+      "sha256": "5e197a086b6a7711baa09afe4ea7c68f0e777b2ff33f1df25a21f375b7d9693a",
+      "size": 101872,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__VCRUNTIME140.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/VCRUNTIME140_1.dll",
+      "sha256": "1f0f5f2ce671e0f68cf96176721df0e5e6f527c8ca9cfa98aa875b5a3816d460",
+      "size": 44528,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__VCRUNTIME140_1.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/d3dcompiler_47.dll",
+      "sha256": "e994847e01a6f1e4cbdc5a864616ac262f67ee4f14db194984661a8d927ab7f4",
+      "size": 4173928,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__d3dcompiler_47.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/libEGL.dll",
+      "sha256": "32092de077fd57b6ef355705ec46c6d21f6d72fbe3d3a5dd628f2a29185a96fa",
+      "size": 25072,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__libEGL.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/libGLESv2.dll",
+      "sha256": "50fad5605b3d57627848b3b84a744dfb6a045609b8236b04124f2234676758d8",
+      "size": 3385328,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__libGLESv2.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/libcrypto-1_1-x64.dll",
+      "sha256": "6db7bdb60559b52e27edb228ae25dcc4c5dd84943ad8e11eac1ef87250c94df4",
+      "size": 3205632,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__libcrypto-1_1-x64.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/libssl-1_1-x64.dll",
+      "sha256": "da280e1d3cb5168e5e584a57058eb5b05fb3be36bdaefd20a144f4da3cdb9030",
+      "size": 681472,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__libssl-1_1-x64.dll"
+    },
+    {
+      "path": "_internal/PyQt5/Qt5/bin/opengl32sw.dll",
+      "sha256": "963641a718f9cae2705d5299eae9b7444e84e72ab3bef96a691510dd05fa1da4",
+      "size": 20923392,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__PyQt5__Qt5__bin__opengl32sw.dll"
+    },
+    {
+      "path": "_internal/app/assets/nexus.ico",
+      "sha256": "ecc45ac4a229de25762e00772a38e4bbaff48215470ee2d76a4c9d5bb5347034",
+      "size": 13453,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__nexus.ico"
+    },
+    {
+      "path": "_internal/app/assets/nexus.png",
+      "sha256": "099e84eef2842b9cafd1c05e33aa1689b5860162190e17e9e6682d4fa1e96f87",
+      "size": 3214,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__nexus.png"
+    },
+    {
+      "path": "_internal/app/assets/sokka.ico",
+      "sha256": "496d7c66b302184d8473f42e9dc6f8e5707673c2b5c8d35dd214028a424f09cc",
+      "size": 61614,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__sokka.ico"
+    },
+    {
+      "path": "_internal/app/assets/sokka.png",
+      "sha256": "3d5250c5c8c45c7f44b920ec6dc374317bc164ea8a215be54ea05757a13058d4",
+      "size": 76955,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__sokka.png"
+    },
+    {
+      "path": "_internal/app/assets/fonts/Cairo-Bold.ttf",
+      "sha256": "50f4ff574b0cee4166b25193599b14d41ca11ab30d2866456abad63931234278",
+      "size": 164600,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__fonts__Cairo-Bold.ttf"
+    },
+    {
+      "path": "_internal/app/assets/fonts/Cairo-Regular.ttf",
+      "sha256": "f4669b15cd92a4088af4b8e6761b9f938320d69177d95232d18c50b8c743b357",
+      "size": 164492,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__fonts__Cairo-Regular.ttf"
+    },
+    {
+      "path": "_internal/app/assets/fonts/Cairo-SemiBold.ttf",
+      "sha256": "66d73575ce661a65e75204193b02aa886b7be9f4385761c3f1b07246d8b2b83f",
+      "size": 164840,
+      "url": "https://github.com/Kaiox1290/Sokkatools/releases/download/v1.0.0/_internal__app__assets__fonts__Cairo-SemiBold.ttf"
+    }
+  ]
+}
